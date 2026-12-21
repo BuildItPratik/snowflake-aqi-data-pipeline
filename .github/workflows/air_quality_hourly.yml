@@ -18,6 +18,7 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
+      API_KEY: ${{ secrets.DATA_GOV_API_KEY}}
       ACCOUNT: ${{ secrets.SNOWFLAKE_ACCOUNT }}
       USER: ${{ secrets.SNOWFLAKE_USER }}
       PASSWORD: ${{ secrets.SNOWFLAKE_PASSWORD }}
