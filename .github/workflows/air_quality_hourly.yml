@@ -4,7 +4,7 @@ name: india_air_quality_json
 on:
    workflow_dispatch: # Allows manual test runs from the Actions tab
    schedule:
-      - cron: '45 * * * *'  # Runs every 45th min
+      - cron: '52 * * * *'  # Runs every 45th min
 
 # A workflow run is made up of one or more jobs that can run sequentially or in parallel
 jobs:
